@@ -45,7 +45,7 @@ But I'm unable to put that into dialogue form.. please feel free to add or corre
 
 *Lotte:* 
 
-- ask Thomas about RFC5444 best practices draft
+- ask Thomas about RFC5444 best practices draft [awaiting answer]
 - write proposal for a packet format description
 
 ## Next meeting 
