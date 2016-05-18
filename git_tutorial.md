@@ -1,0 +1,66 @@
+# Getting started with git
+
+This is not a comprehensive tutorial. The main goal is to enable you to start working on the Draft.
+I've omitted a lot of nifty features and explanations on how git is structured for the sake of simplicity. If you want to know more about anything or find something confusing, please feel free to write me an e-mail (or open an issue about it ;) ).
+
+## What *is* git, exactly?
+
+Git is a distributed version control system. The "version control" part means you can store different iterations of your code (or, in our case, text) and "go back in time" by browsing between them. This can be useful if you notice you've introduced a bug, or deleted some text that you'd like to have back. The "distributed" part means you can share your iterations with others without overwriting their changes.
+
+Everyone runs git on their own computer to record their iterations individually (this is called a 'commit'). When they want to share their progress, they push their iterations to another git repository (in our case the repository hosted by github, https://github.com/Lotterleben/AODVv2-Draft).
+Their changes are then merged seamlessly into the document, even if someone else has been editing the document at the same time.
+If it appears that someone else has been editing the same part of a document, git throws a 'merge conflict'. This means that it doesn't know how to include some changes because it doesn't know which changes are more up to date. You then need to manually tell git which set of changes is correct.
+
+It is important to note that GitHub is *not* git. GitHub is a place where you can set up a git repository on a (public) server to share your progress with others or track it for yourself. In addition to that, it gives you a nice web interface to browse code, open issues and add Wiki pages. BitBucket and GitLab offer the same functionality, but GitHub is currently the most popular one of the bunch.
+
+## Okay, so how do I use that?
+
+### To change/add content...
+
+
+### To comment on somebody's changes...
+Let's say somebody committed something and you want to comment on it. If you go to https://github.com/Lotterleben/AODVv2-Draft/commits/master, you can see all the commits that were made. Click on the commit you want to comment and you'll see something like this:
+
+[](images/comment_1.png)
+
+Now, if you hover above the line number you want to comment on you'll see a blue `+`. Click on that to add your comment:
+
+[](images/comment_2.png)
+
+The person who pushed these changes will get a notification E-Mail and knows exactly which change you're talking about.
+
+### To browse/add/comment on issues...
+
+Issues are not an integral part of git, but github has added an interface to manage issues within a repository hosted at github.
+You can use the web interface at github.com for this:
+
+https://github.com/Lotterleben/AODVv2-Draft/issues
+
+By default, only Open issues are shown. By clicking on `Closed`, you can also browse closed issues.
+
+TODO image
+
+Additionally, you can specify filters to search for an issue you're looking for.
+
+TODO image
+
+If you click on an issue, You can see a description of the issue and its discussion. Please keep discussions in issue on-topic so your replies are easy to find in the future.
+
+TODO add overview screenshot
+
+Labels are used to add properties to an issue (such as 'Major', 'Minor', 'wontfix' etc). Everyone in our author team can add a label to an issue by clicking on "labels" and then selecting one. Please feel free to do so.
+
+Issues can also be assigned to somebody. We can use this feature to document who volunteered to resolve a specific issue. If you're assigned an issue, it is your responsibility to resolve it and mark it as closed.
+
+When an issue is mentioned in a commit (for example, its URL is copy-pasted into the commit message), this will automatically be linked in the issue thread. You can look at the changes made in said commit by clicking on the link:
+
+TODO add clickety image
+
+Note that you'll have to be signed in to comment on an issue.
+
+## Additional remarks
+
+- I know git can be a real pain in the bum. Please feel free to shout at me when something breaks and we'll figure it out together.
+- There are ways to make sure changes are only made after they've been reviewed by another editor. This is usually done with a GitHub feature called **Pull Requests*, which is very nifty, but can also be a bit complicated, especially if you're a beginner. To see hat pull requests look like, you can look [here](https://github.com/RIOT-OS/RIOT/pulls) for an example-- they're basically issues with appended code. If you're interested in using PRs nonetheless, contact me and we'll get started. :)
+- https://guides.github.com has some useful and easy to understand tutorials.
+- **do not** use `git push -f` if you're not 100% sure what you're doing. You might irrevocably break things (I've been there...). If you do and you're afraid you might have broken something, contact me and I'll see what I can do. :)
