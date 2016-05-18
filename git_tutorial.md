@@ -1,7 +1,7 @@
 # Getting started with git
 
 This is not a comprehensive tutorial. The main goal is to enable you to start working on the Draft.
-I've omitted a lot of nifty features and explanations on how git is structured for the sake of simplicity. If you want to know more about anything or find something confusing, please feel free to write me an e-mail (or open an issue about it ;) ).
+I've omitted a lot of nifty features and explanations on how git is structured internally for the sake of simplicity. If you want to know more about anything or find something confusing, please feel free to write me an e-mail (or open an issue about it ;) ).
 
 ## What *is* git, exactly?
 
@@ -14,14 +14,54 @@ It is important to note that GitHub is *not* git. GitHub is a place where you ca
 
 ## Okay, so how do I use that?
 There are different clients that you can use. For example, [GitHub has developed a GUI for Mac and Windows](https://desktop.github.com). You can also use git on the command line (that's what I do). What you choose is a matter of preference.
+In the following, I'll use screenshots of the GitHub editor and name the corresponding command line commands, but your editor should have buttons that do the same thing.
 
-### To change/add content...
+### Setup
+
 TODO
 
+### To change/add content...
+Whenever you make a change to a document, you can `add` this change to be included in the next recorded iteration. You can subsequently add changes in multiple files, or you can add, edit, and add again. It'll all be recorded as one big lump of changes. (This is the "staging area" some git tutorials talk about).
+
+TODO: git add screenshot
+
+On the command line, you'd enter:
+
+    git add path/to/file
+
+Then, when you're satisfied with your changes, you can `commit` them. This marks them as an iteration. You'll be asked to add a commit message, in which you can summarize your changes.
+
+TODO: git commit screenshot
+
+On the command line, you'd enter:
+
+    git commit
+
+(Then, vim/emacs/nano pops up and asks you for a commit message.)
+
+Up until now, all of your activities have been local (i.e. visible only on your machine). To share your changes with others, you `push` them to the repository we're sharing on GitHub.
+
+TODO: git push screenshot
+
+On the command line, you'd enter:
+
+    git push
+
+(Then, vim/emacs/nano pops up and asks you for a commit message.)
+
+Sometimes, someone else has pushed changes while you've been adding yours. In this case, you'll need to retrieve their changes from the GitHub repository before you can push your own:
+
+TODO: git pull screenshot
+
+On the command line, you'd enter:
+
+    git pull
+
+And then you can push as usual.
 
 If it appears that someone else has been editing the same part of a document, git throws a 'merge conflict'. This means that it doesn't know how to include some changes because it doesn't know which changes are more up to date. You then need to manually tell git which set of changes is correct.
 
-TODO: how?
+TODO: how to resolve those.
 
 ### To comment on somebody's changes...
 Let's say somebody committed something and you want to comment on it. If you go to https://github.com/Lotterleben/AODVv2-Draft/commits/master, you can see all the commits that were made. Click on the commit you want to comment and you'll see something like this:
