@@ -9,14 +9,19 @@ Git is a distributed version control system. The "version control" part means yo
 
 Everyone runs git on their own computer to record their iterations individually (this is called a 'commit'). When they want to share their progress, they push their iterations to another git repository (in our case the repository hosted by github, https://github.com/Lotterleben/AODVv2-Draft).
 Their changes are then merged seamlessly into the document, even if someone else has been editing the document at the same time.
-If it appears that someone else has been editing the same part of a document, git throws a 'merge conflict'. This means that it doesn't know how to include some changes because it doesn't know which changes are more up to date. You then need to manually tell git which set of changes is correct.
 
 It is important to note that GitHub is *not* git. GitHub is a place where you can set up a git repository on a (public) server to share your progress with others or track it for yourself. In addition to that, it gives you a nice web interface to browse code, open issues and add Wiki pages. BitBucket and GitLab offer the same functionality, but GitHub is currently the most popular one of the bunch.
 
 ## Okay, so how do I use that?
+There are different clients that you can use. For example, [GitHub has developed a GUI for Mac and Windows](https://desktop.github.com). You can also use git on the command line (that's what I do). What you choose is a matter of preference.
 
 ### To change/add content...
 TODO
+
+
+If it appears that someone else has been editing the same part of a document, git throws a 'merge conflict'. This means that it doesn't know how to include some changes because it doesn't know which changes are more up to date. You then need to manually tell git which set of changes is correct.
+
+TODO: how?
 
 ### To comment on somebody's changes...
 Let's say somebody committed something and you want to comment on it. If you go to https://github.com/Lotterleben/AODVv2-Draft/commits/master, you can see all the commits that were made. Click on the commit you want to comment and you'll see something like this:
@@ -61,3 +66,4 @@ Note that you'll have to be signed in to comment on an issue.
 - There are ways to make sure changes are only made after they've been reviewed by another editor. This is usually done with a GitHub feature called **Pull Requests*, which is very nifty, but can also be a bit complicated, especially if you're a beginner. To see hat pull requests look like, you can look [here](https://github.com/RIOT-OS/RIOT/pulls) for an example-- they're basically issues with appended code. If you're interested in using PRs nonetheless, contact me and we'll get started. :)
 - https://guides.github.com has some useful and easy to understand tutorials.
 - **do not** use `git push -f` if you're not 100% sure what you're doing. You might irrevocably break things (I've been there...). If you do and you're afraid you might have broken something, contact me and I'll see what I can do. :)
+- If you use git on the command line, I can highly recommend installing [scm breeze](https://github.com/ndbroadbent/scm_breeze). It makes the whole process a lot more overseeable and less confusing.
