@@ -37,12 +37,9 @@ You can use the web interface at github.com for this:
 https://github.com/Lotterleben/AODVv2-Draft/issues
 
 By default, only Open issues are shown. By clicking on `Closed`, you can also browse closed issues.
-
-TODO image
-
 Additionally, you can specify filters to search for an issue you're looking for.
 
-TODO image
+![](images/filters.png)
 
 If you click on an issue, You can see a description of the issue and its discussion. Please keep discussions in issue on-topic so your replies are easy to find in the future.
 
