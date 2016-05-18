@@ -100,9 +100,9 @@ Additionally, you can specify filters to search for an issue you're looking for.
 
 ![](images/filters.png)
 
-If you click on an issue, You can see a description of the issue and its discussion. Please keep discussions in issue on-topic so your replies are easy to find in the future.
+If you click on the title of an issue, You can see a description of the issue and its discussion. Please keep discussions in issue on-topic so your replies are easy to find in the future.
 
-TODO add overview screenshot
+![](images/issue.png)
 
 Labels are used to add properties to an issue (such as 'Major', 'Minor', 'wontfix' etc). Everyone in our author team can add a label to an issue by clicking on "labels" and then selecting one. Please feel free to do so.
 
@@ -117,7 +117,7 @@ Note that you'll have to be signed in to comment on an issue.
 ## Additional remarks
 
 - I know git can be a real pain in the bum. Please feel free to shout at me when something breaks and we'll figure it out together.
-- There are ways to make sure changes are only made after they've been reviewed by another editor. This is usually done with a GitHub feature called **Pull Requests*, which is very nifty, but can also be a bit complicated, especially if you're a beginner. To see hat pull requests look like, you can look [here](https://github.com/RIOT-OS/RIOT/pulls) for an example-- they're basically issues with appended code. If you're interested in using PRs nonetheless, contact me and we'll get started. :)
+- There are ways to make sure changes are only made after they've been reviewed by another editor. This is usually done with a GitHub feature called **Pull Requests*, which is very nifty, but can also be a bit complicated, especially if you're a beginner. To see hat pull requests look like, you can look [here](https://github.com/RIOT-OS/RIOT/pulls) for an example-- they're basically issues with appended code. https://guides.github.com/introduction/flow/ Explains the workflow for them very nicely. If you're interested in using PRs, contact me and we'll get started. :)
 - https://guides.github.com has some useful and easy to understand tutorials.
 - **do not** use `git push -f` if you're not 100% sure what you're doing. You might irrevocably break things (I've been there...). If you do and you're afraid you might have broken something, contact me and I'll see what I can do. :)
 - If you use git on the command line, I can highly recommend installing [scm breeze](https://github.com/ndbroadbent/scm_breeze). It makes the whole process a lot more overseeable and less confusing.
