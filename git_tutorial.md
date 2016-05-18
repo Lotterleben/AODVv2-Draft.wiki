@@ -21,11 +21,11 @@ TODO
 ### To comment on somebody's changes...
 Let's say somebody committed something and you want to comment on it. If you go to https://github.com/Lotterleben/AODVv2-Draft/commits/master, you can see all the commits that were made. Click on the commit you want to comment and you'll see something like this:
 
-[](https://github.com/Lotterleben/AODVv2-Draft/wiki/images/comment_1.png)
+![](https://github.com/Lotterleben/AODVv2-Draft/wiki/images/comment_1.png)
 
 Now, if you hover above the line number you want to comment on you'll see a blue `+`. Click on that to add your comment:
 
-[](https://github.com/Lotterleben/AODVv2-Draft/wiki/images/comment_2.png)
+![](https://github.com/Lotterleben/AODVv2-Draft/wiki/images/comment_2.png)
 
 The person who pushed these changes will get a notification E-Mail and knows exactly which change you're talking about.
 
@@ -54,7 +54,7 @@ Issues can also be assigned to somebody. We can use this feature to document who
 
 When an issue is mentioned in a commit (for example, its URL is copy-pasted into the commit message), this will automatically be linked in the issue thread. You can look at the changes made in said commit by clicking on the link:
 
-[](https://cloud.githubusercontent.com/assets/581552/15326613/eae55726-1c4e-11e6-9332-6a1729d8c8ba.png)
+![](https://cloud.githubusercontent.com/assets/581552/15326613/eae55726-1c4e-11e6-9332-6a1729d8c8ba.png)
 
 Note that you'll have to be signed in to comment on an issue.
 
