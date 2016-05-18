@@ -28,7 +28,7 @@ On the command line, you'd enter:
 
 You should then see something like this:
 
-![](history/history.png)
+![](images/history.png)
 
 This is an overview over all the changes that have been made recently. You're now ready to make changes to `AODVv2.mkd` using your favourite editor.
 
@@ -37,7 +37,7 @@ Whenever you make a change to a document, you can `add` this change to be includ
 
 After you've made your changes, you should see something like "1 Uncommited Change" in the GitHub client. Click on that and you'll see:
 
-![](history/add.png)
+![](images/add.png)
 
 On the command line, you'd enter:
 
@@ -45,7 +45,7 @@ On the command line, you'd enter:
 
 Then, when you're satisfied with your changes, you can `commit` them. This marks them as an iteration. Check all changes you want to commit. You'll be asked to add a commit message, in which you can summarize your changes. Then click "Commit to master"
 
-![](history/commit.png)
+![](images/commit.png)
 
 On the command line, you'd enter:
 
@@ -55,7 +55,7 @@ On the command line, you'd enter:
 
 Up until now, all of your activities have been local (i.e. visible only on your machine). To share your commits with others, you `push` them to the repository we're sharing on GitHub. To do this, click the `sync` button (or look for a `push` button in your client). Now you can see that your commit is also visible in the [web interface](https://github.com/Lotterleben/AODVv2-Draft/commits/master):
 
-![](history/push.png)
+![](images/push.png)
 
 On the command line, you'd enter:
 
