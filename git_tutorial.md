@@ -14,24 +14,38 @@ It is important to note that GitHub is *not* git. GitHub is a place where you ca
 
 ## Okay, so how do I use that?
 There are different clients that you can use. For example, [GitHub has developed a GUI for Mac and Windows](https://desktop.github.com). You can also use git on the command line (that's what I do). What you choose is a matter of preference.
-In the following, I'll use screenshots of the GitHub editor and name the corresponding command line commands, but your editor should have buttons that do the same thing.
+In the following, I'll use screenshots of the GitHub editor and name the corresponding command line commands (you only need to use one of the two), but your editor should have buttons that do the same thing.
 
 ### Setup
 
-TODO
+First, you need to `clone` our repository onto your local computer.
+
+![](images/clone.png)
+
+On the command line, you'd enter:
+
+    git clone https://github.com/Lotterleben/AODVv2-Draft.git
+
+You should then see something like this:
+
+![](history/history.png)
+
+This is an overview over all the changes that have been made recently. You're now ready to make changes to `AODVv2.mkd` using your favourite editor.
 
 ### To change/add content...
 Whenever you make a change to a document, you can `add` this change to be included in the next recorded iteration. You can subsequently add changes in multiple files, or you can add, edit, and add again. It'll all be recorded as one big lump of changes. (This is the "staging area" some git tutorials talk about).
 
-TODO: git add screenshot
+After you've made your changes, you should see something like "1 Uncommited Change" in the GitHub client. Click on that and you'll see:
+
+![](history/add.png)
 
 On the command line, you'd enter:
 
     git add path/to/file
 
-Then, when you're satisfied with your changes, you can `commit` them. This marks them as an iteration. You'll be asked to add a commit message, in which you can summarize your changes.
+Then, when you're satisfied with your changes, you can `commit` them. This marks them as an iteration. Check all changes you want to commit. You'll be asked to add a commit message, in which you can summarize your changes. Then click "Commit to master"
 
-TODO: git commit screenshot
+![](history/commit.png)
 
 On the command line, you'd enter:
 
@@ -39,9 +53,9 @@ On the command line, you'd enter:
 
 (Then, vim/emacs/nano pops up and asks you for a commit message.)
 
-Up until now, all of your activities have been local (i.e. visible only on your machine). To share your changes with others, you `push` them to the repository we're sharing on GitHub.
+Up until now, all of your activities have been local (i.e. visible only on your machine). To share your commits with others, you `push` them to the repository we're sharing on GitHub. To do this, click the `sync` button (or look for a `push` button in your client). Now you can see that your commit is also visible in the [web interface](https://github.com/Lotterleben/AODVv2-Draft/commits/master):
 
-TODO: git push screenshot
+![](history/push.png)
 
 On the command line, you'd enter:
 
