@@ -18,7 +18,7 @@ In the following, I'll use screenshots of the GitHub editor and name the corresp
 
 ### Setup
 
-First, you need to `clone` our repository onto your local computer.
+First, you need to `clone` our repository. This downloads all the files contained in our repository onto your computer.
 
 ![](images/clone.png)
 
