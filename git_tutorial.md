@@ -80,12 +80,36 @@ TODO: how to resolve those.
 ### Pull Requests
 Pull requests are a way to present a specific set of changes to your Co-Authors in order to get them reviewed and merged into the Draft text. This section will walk you through the process of making the changes correctly and opening a pull request for them.
 
-1. You can only open a pull request if your changes are contained in a separate branch, so it's a good idea to create this branch before you make any of the desired changes.  
+You can only open a pull request if your changes are contained in a separate branch, so it's a good idea to create this branch before you make any of the desired changes.  
 First, make sure you've got the latest version of the `master` branch by clicking the `sync` button in the git GUI or running `git pull` in the command line.  
 Then, create a new branch off the master branch:
 
-TODO this si where I left off
+![](images/branch.png)
 
+On the command line, you'd enter:
+
+    git checkout -b <your branch name>
+
+Now you can make your changes. Record each of your changes as a commit:
+
+![](images/branch_commit.png)
+
+On the command line, you'd enter:
+
+    git commit
+
+*(The little grey line below the long grey line represents your branch, with each circle representing one commit)*
+
+When you've made all the changes you want to make, push your branch to GitHub by clicking the `push` button (or running `git push -u <your branch name>`).
+
+Now, you can open a Pull Request for your changes! If you visi https://github.com/Lotterleben/AODVv2-Draft, you'll notice that your branch is highlighted like this:
+
+![](images/branch_highlight.png)
+
+If you click on "Compare & pull request", you'll be redirected to an overview over all of your changes. You'll also be given the chance to leave a comment about what this pull request does. (You can find a more detailed description of the pull request interface [here](https://help.github.com/articles/using-pull-requests/))  
+:bulb: If you mention the number of the issue you're trying to solve (for example by saying "fixes issue #42"), a link to said issue will appear in your pull request, and your pull request will be linked in the issue. :bulb:  
+
+Finally, click "create pull request", and you're done!
 
 ### To comment on somebody's changes...
 Let's say somebody committed something and you want to comment on it. If you go to https://github.com/Lotterleben/AODVv2-Draft/commits/master, you can see all the commits that were made. Click on the commit you want to comment and you'll see something like this:
