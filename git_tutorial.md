@@ -5,7 +5,7 @@ I've omitted a lot of nifty features and explanations on how git is structured i
 
 ## What *is* git, exactly?
 
-Git is a distributed version control system. The "version control" part means you can store different iterations of your code (or, in our case, text) and "go back in time" by browsing between them. This can be useful if you notice you've introduced a bug, or deleted some text that you'd like to have back. The "distributed" part means you can share your iterations with others without overwriting their changes.
+Git is a distributed version control system. The "version control" part means you can store different iterations of your code (or, in our case, text) and "go back in time" by browsing between them. This can be useful if you notice you've introduced a bug, or deleted some text that you'd like to have back. The "distributed" part means you can work on your iterations locally and share them with others when you're ready, all without overwriting their changes.
 
 Everyone runs git on their own computer to record their iterations individually (this is called a 'commit'). When they want to share their progress, they push their iterations to another git repository (in our case the repository hosted by github, https://github.com/Lotterleben/AODVv2-Draft).
 Their changes are then merged seamlessly into the document, even if someone else has been editing the document at the same time.
@@ -82,7 +82,7 @@ Pull requests are a way to present a specific set of changes to your Co-Authors 
 
 You can only open a pull request if your changes are contained in a separate branch, so it's a good idea to create this branch before you make any of the desired changes.
 
-First, make sure you've got the latest version of the `master` branch by clicking the `sync` button in the git GUI or running `git pull` in the command line.
+First, make sure that you're on the master branch (check if the little drop down menu at the top says master, pick master if it doesn't) and you've got the latest version of the `master` branch by clicking the `sync` button in the git GUI or running `git pull` in the command line.
 
 Then, create a new branch off the master branch:
 
