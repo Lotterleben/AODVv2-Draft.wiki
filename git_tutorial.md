@@ -80,8 +80,10 @@ TODO: how to resolve those.
 ### Pull Requests
 Pull requests are a way to present a specific set of changes to your Co-Authors in order to get them reviewed and merged into the Draft text. This section will walk you through the process of making the changes correctly and opening a pull request for them.
 
-You can only open a pull request if your changes are contained in a separate branch, so it's a good idea to create this branch before you make any of the desired changes.  
-First, make sure you've got the latest version of the `master` branch by clicking the `sync` button in the git GUI or running `git pull` in the command line.  
+You can only open a pull request if your changes are contained in a separate branch, so it's a good idea to create this branch before you make any of the desired changes.
+
+First, make sure you've got the latest version of the `master` branch by clicking the `sync` button in the git GUI or running `git pull` in the command line.
+
 Then, create a new branch off the master branch:
 
 ![](images/branch.png)
@@ -100,13 +102,15 @@ On the command line, you'd enter:
 
 *(The little grey line below the long grey line represents your branch, with each circle representing one commit)*
 
-When you've made all the changes you want to make, push your branch to GitHub by clicking the `push` button (or running `git push -u <your branch name>`).
+When you've made all the changes you want to make, push your branch to GitHub by clicking the `publish` button (or running `git push -u <your branch name>`).
 
-Now, you can open a Pull Request for your changes! If you visi https://github.com/Lotterleben/AODVv2-Draft, you'll notice that your branch is highlighted like this:
+Now, you can open a Pull Request for your changes! If you visit https://github.com/Lotterleben/AODVv2-Draft, you'll notice that your branch is highlighted like this:
 
 ![](images/branch_highlight.png)
 
-If you click on "Compare & pull request", you'll be redirected to an overview over all of your changes. You'll also be given the chance to leave a comment about what this pull request does. (You can find a more detailed description of the pull request interface [here](https://help.github.com/articles/using-pull-requests/))  
+If you click on "Compare & pull request", you'll be redirected to an overview over all of your changes. You'll also be given the chance to leave a comment about what this pull request does.
+*(You can find a more detailed description of the pull request interface [here](https://help.github.com/articles/using-pull-requests/))*
+
 :bulb: If you mention the number of the issue you're trying to solve (for example by saying "fixes issue #42"), a link to said issue will appear in your pull request, and your pull request will be linked in the issue. :bulb:  
 
 Finally, click "create pull request", and you're done!
