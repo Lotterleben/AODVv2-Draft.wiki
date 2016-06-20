@@ -77,6 +77,16 @@ If it appears that someone else has been editing the same part of a document, gi
 
 TODO: how to resolve those.
 
+### Pull Requests
+Pull requests are a way to present a specific set of changes to your Co-Authors in order to get them reviewed and merged into the Draft text. This section will walk you through the process of making the changes correctly and opening a pull request for them.
+
+1. You can only open a pull request if your changes are contained in a separate branch, so it's a good idea to create this branch before you make any of the desired changes.  
+First, make sure you've got the latest version of the `master` branch by clicking the `sync` button in the git GUI or running `git pull` in the command line.  
+Then, create a new branch off the master branch:
+
+TODO this si where I left off
+
+
 ### To comment on somebody's changes...
 Let's say somebody committed something and you want to comment on it. If you go to https://github.com/Lotterleben/AODVv2-Draft/commits/master, you can see all the commits that were made. Click on the commit you want to comment and you'll see something like this:
 
